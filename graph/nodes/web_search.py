@@ -12,14 +12,9 @@ def web_search(state: GraphState) -> Dict[str, Any]:
     question = state["question"]
     documents = state.get("documents")
 
-    ddg_results = DDGS().text(
-        question,
-        max_results=3
-    )
+    ddg_results = DDGS().text(question, max_results=3)
 
-    joined_ddg_result = "\n".join(
-        result["body"] for result in ddg_results
-    )
+    joined_ddg_result = "\n".join(result["body"] for result in ddg_results)
 
     web_results = Document(page_content=joined_ddg_result)
 
@@ -32,8 +27,6 @@ def web_search(state: GraphState) -> Dict[str, Any]:
 
 
 if __name__ == "__main__":
-    result = web_search(
-        state={"question": "agent memory", "documents": None}
-    )
+    result = web_search(state={"question": "agent memory", "documents": None})
 
     print(result)

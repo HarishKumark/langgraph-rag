@@ -1,6 +1,5 @@
-
-from ingestion import retriever
 from graph.chains.retrieval_grader import GradeDocuments, retrieval_grader
+from ingestion import retriever
 
 
 def test_retrival_grader_answer_yes() -> None:

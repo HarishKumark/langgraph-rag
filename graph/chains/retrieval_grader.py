@@ -4,11 +4,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_ollama import ChatOllama
 from pydantic import BaseModel, Field
 
-
-llm = ChatOllama(
-    model="llama3.1:8b",
-    temperature=0
-)
+llm = ChatOllama(model="llama3.1:8b", temperature=0)
 
 
 class GradeDocuments(BaseModel):
@@ -35,10 +31,7 @@ is relevant to the question."""
 grade_prompt = ChatPromptTemplate.from_messages(
     [
         ("system", system),
-        (
-            "human",
-            "Retrieved document: \n\n {document} \n\n User question: {question}"
-        ),
+        ("human", "Retrieved document: \n\n {document} \n\n User question: {question}"),
     ]
 )
 

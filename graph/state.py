@@ -12,6 +12,7 @@ class GraphState(TypedDict):
         documents: list of documents
 
     """
+
     question: str
     generation: str
     web_search: bool

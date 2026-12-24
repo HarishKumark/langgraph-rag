@@ -1,12 +1,9 @@
-from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_unstructured import UnstructuredLoader
 from langchain_chroma import Chroma
 from langchain_ollama import OllamaEmbeddings
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+from langchain_unstructured import UnstructuredLoader
 
-
-embeddings = OllamaEmbeddings(
-    model="nomic-embed-text"
-)
+embeddings = OllamaEmbeddings(model="nomic-embed-text")
 
 
 urls = [
@@ -18,9 +15,7 @@ urls = [
 
 docs = [
     UnstructuredLoader(
-        web_url=url,
-        chunking_strategy="basic",
-        max_characters=1000000
+        web_url=url, chunking_strategy="basic", max_characters=1000000
     ).load()
     for url in urls
 ]
@@ -28,8 +23,7 @@ docs = [
 docs_list = [item for sublist in docs for item in sublist]
 
 text_splitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(
-    chunk_size=250,
-    chunk_overlap=0
+    chunk_size=250, chunk_overlap=0
 )
 
 

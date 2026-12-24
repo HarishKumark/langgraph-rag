@@ -1,0 +1,57 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# ChromaDB vector database
+.chroma/
+chroma_db/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Linter and type checker caches
+.ruff_cache/
+.mypy_cache/
+
+# LangGraph local data
+.langgraph_api/
+
+# Local AI models
+models/
+*.gguf
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

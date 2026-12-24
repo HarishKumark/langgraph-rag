@@ -1,0 +1,23 @@
+[project]
+name = "langgraph-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "black>=25.11.0",
+    "ddgs>=9.8.0",
+    "isort>=6.1.0",
+    "langchain>=0.3.30",
+    "langchain-chroma>=0.2.6",
+    "langchain-huggingface>=0.3.1",
+    "langchain-ollama>=0.3.10",
+    "langchain-openai>=0.3.35",
+    "langchain-text-splitters>=0.3.11",
+    "langchain-unstructured>=0.1.6",
+    "langgraph>=0.6.11",
+    "pydantic>=2.13.5",
+    "pytest>=8.4.2",
+    "sentence-transformers>=5.1.2",
+    "unstructured>=0.18.3",
+]

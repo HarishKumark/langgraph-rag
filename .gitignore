@@ -55,3 +55,11 @@ models/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing cache
+.pytest_cache/
